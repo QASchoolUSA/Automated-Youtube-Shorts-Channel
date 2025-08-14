@@ -1,0 +1,59 @@
+# TikTok Configuration
+tiktok:
+  channels:
+    - "https://www.tiktok.com/@scare.prank.usa67"
+    - "https://www.tiktok.com/@funnyvideosoftok"
+    # Popular alternatives (if original channels have issues):
+    # - "https://www.tiktok.com/@zachking"  # Popular magic/illusion creator
+    # - "https://www.tiktok.com/@spencerx"  # Beatboxer, very popular
+    # Add more TikTok channel URLs here
+  
+  download_options:
+    quality: "best"
+    format: "mp4"
+    max_duration: 180  # Maximum video duration in seconds (3 minutes)
+    min_duration: 10   # Minimum video duration in seconds
+
+# YouTube Configuration
+youtube:
+  upload:
+    title_template: "{original_title} #Shorts"
+    description_template: |
+      Original video from TikTok
+      
+      #Shorts #TikTok #Viral
+      
+      Follow for more content!
+    
+    tags:
+      - "shorts"
+      - "tiktok"
+      - "viral"
+      - "trending"
+    
+    category_id: 24  # Entertainment category
+    privacy_status: "private"  # public, unlisted, private
+    
+    # Thumbnail settings
+    auto_thumbnail: true
+    thumbnail_timestamp: 2  # Extract thumbnail at 2 seconds
+
+# Application Settings
+app:
+  videos_per_run: 1  # Number of videos to process per run
+  max_retries: 3
+  retry_delay: 5  # seconds
+  
+  # File cleanup
+  keep_original_files: true
+  cleanup_after_upload: true
+  
+  # Logging
+  log_level: "INFO"  # DEBUG, INFO, WARNING, ERROR
+  log_file: "logs/automation.log"
+
+# Database
+database:
+  path: "data/database.db"
+  backup_enabled: true
+  backup_interval: 7  # days

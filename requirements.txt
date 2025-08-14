@@ -1,0 +1,23 @@
+# TikTok downloading
+yt-dlp==2023.12.30
+
+# YouTube API
+google-api-python-client==2.110.0
+google-auth-httplib2==0.2.0
+google-auth-oauthlib==1.2.0
+
+# Database (sqlite3 is built into Python)
+
+# Configuration
+PyYAML==6.0.1
+
+# Utilities
+requests==2.31.0
+pillow==10.1.0
+python-dateutil==2.8.2
+
+# Logging
+coloredlogs==15.0.1
+
+# File handling
+pathos==0.3.1

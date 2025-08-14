@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  youtube-automation:
+    build: .
+    container_name: youtube-automation
+    network_mode: "host"  # Use host network to bypass TikTok restrictions
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+      - ./config:/app/config
+    environment:
+      - TZ=America/New_York
+      - PYTHONUNBUFFERED=1
+    restart: "no"
+    # Removed networks section - not needed with host network mode
